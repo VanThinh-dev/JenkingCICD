@@ -5,6 +5,8 @@ pipeline {
         stage('Pull Code') {
             steps {
                 git branch: 'main', url: 'https://github.com/VanThinh-dev/JenkingCICD.git'
+                credentialsId: 'github-cred'
+
             }
         }
         stage('Build') {
